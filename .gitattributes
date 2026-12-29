@@ -1,0 +1,15 @@
+# Normalize line endings for text files, keep binaries untouched
+* text=auto
+
+*.cs text eol=lf
+*.csproj text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.iss text eol=lf
+*.ps1 text eol=lf
+*.json text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+*.png binary
+*.ico binary
